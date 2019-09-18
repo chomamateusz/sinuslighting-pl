@@ -17,9 +17,16 @@
   max-width: 100%;
 }
 
+.site-title__logo--small {
+  max-height: 60px;
+}
+
 @media (max-width: 768px) {
   .site-title__logo {
     max-height: 60px;
+  }
+  .site-title__logo--small{
+    max-height: 40px;
   }
 }
 
@@ -47,3 +54,15 @@
 }
 
 /* END OF SLIDER WRAP */
+
+/* MAIN CONTENT */
+
+.artigo-container--main{
+  padding-top: 50px;
+}
+
+.gallery__image{
+  width: 100%;
+}
+
+/* END OF MAIN CONTENT */
