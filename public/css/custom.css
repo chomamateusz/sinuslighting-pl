@@ -1,5 +1,17 @@
 /* HEADER */
 
+#artigo-responsive-menu-trigger:before{
+  position: static !important;
+}
+
+#artigo-responsive-menu-trigger{
+  left: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  width: 100% !important;
+  text-align: center !important;
+}
+
 .site-title__logo {
   max-height: 100px;
   max-width: 100%;
