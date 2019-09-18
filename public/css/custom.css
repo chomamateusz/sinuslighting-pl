@@ -20,3 +20,18 @@
 }
 
 /* END OF MAIN NAVIGATION */
+
+/* SLIDER WRAP */
+
+.slider__button--arrow {
+  position: relative;
+  left: 0px;
+  top: 2px;
+  transition: 0.5s ease-in-out !important;
+}
+
+.slider__button:hover .slider__button--arrow {
+  left: 10px;
+}
+
+/* END OF SLIDER WRAP */
