@@ -1,0 +1,13 @@
+/* HEADER */
+.site-title__logo{
+  max-height: 100px;
+  max-width: 100%;
+}
+
+@media (max-width: 768px){
+  .site-title__logo{
+    max-height: 60px;
+  }
+}
+
+/* END OF HEADER */
