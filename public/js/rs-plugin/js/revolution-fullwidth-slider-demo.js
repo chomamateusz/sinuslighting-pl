@@ -33,7 +33,7 @@ var revapi14,
                     mouseScrollReverse: "default",
                     onHoverStop: "off",
                     bullets: {
-                        enable: true,
+                        enable: false,
                         hide_onmobile: false,
                         style: "bullet-bar",
                         hide_onleave: false,
