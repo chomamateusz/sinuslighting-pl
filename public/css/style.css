@@ -823,19 +823,6 @@ input[type="checkbox"], input[type="radio"] {
  * -----------------------------------------------------------------------------
  */
 
-#preloader {
-	width:100%;
-	height:100%;
-	position:fixed;
-	top:0;
-	left:0;
-	background-color:#fff;
-	background-image:url(../img/preloader.gif);
-	background-repeat:no-repeat;
-	background-position:center;
-	z-index:10002
-}
-
 a {
 	text-decoration: none;
 	webkit-transition:all .5s ease 10ms;
