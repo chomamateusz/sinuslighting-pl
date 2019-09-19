@@ -10,6 +10,7 @@ COPY package.json package-lock.json ./
 RUN npm config set '@bit:registry' https://node.bit.dev
 RUN npm install --production
 
+COPY ./views ./views
 COPY ./public ./public
 COPY ./src ./src
 
