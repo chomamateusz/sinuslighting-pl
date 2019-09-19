@@ -32,6 +32,16 @@
 
 /* END OF HEADER */
 
+/* SLIDER */
+
+.slider__logo-letter {
+  background: -webkit-linear-gradient(#d6ead7, #fee25d);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* END OF SLIDER */
+
 /* MAIN NAVIGATION */
 
 .main-nav__li--bold {
@@ -60,6 +70,7 @@
 .artigo-container--main {
   padding-top: 50px;
 }
+
 .artigo-container--no--margin {
   padding-top: 50px;
 }
@@ -87,7 +98,7 @@
   margin: 0px !important;
 }
 
-.artigo-contact-form input[type="submit"]{
+.artigo-contact-form input[type="submit"] {
   width: 100%;
 }
 
@@ -110,7 +121,6 @@
   justify-content: center;
   align-content: center;
   place-items: center;
-
   background-color: black;
 }
 
