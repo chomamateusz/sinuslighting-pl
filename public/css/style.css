@@ -305,43 +305,43 @@ div, article, aside, details, figcaption, figure, footer, header, hgroup, nav, s
 
 @font-face {
 	font-family: 'Droid Sans';
-	src: url('fonts/droidsans-webfont.woff2') format('woff2'),
-	url('fonts/droidsans-webfont.woff') format('woff');
+	src: url('/fonts/droidsans-webfont.woff2') format('woff2'),
+	url('/fonts/droidsans-webfont.woff') format('woff');
 	font-weight: normal;
 	font-style: normal;
 }
 @font-face {
     font-family: 'Droid Sans Bold';
-    src: url('fonts/droidsans-bold-webfont.woff2') format('woff2'),
-         url('fonts/droidsans-bold-webfont.woff') format('woff');
+    src: url('/fonts/droidsans-bold-webfont.woff2') format('woff2'),
+         url('/fonts/droidsans-bold-webfont.woff') format('woff');
     font-weight: normal;
     font-style: normal;
 }
 @font-face {
     font-family: 'Droid Serif';
-    src: url('fonts/droidserif-regular-webfont.woff2') format('woff2'),
-         url('fonts/droidserif-regular-webfont.woff') format('woff');
+    src: url('/fonts/droidserif-regular-webfont.woff2') format('woff2'),
+         url('/fonts/droidserif-regular-webfont.woff') format('woff');
     font-weight: normal;
     font-style: normal;
 }
 @font-face {
     font-family: 'Droid Serif Bold';
-    src: url('fonts/droidserif-bold-webfont.woff2') format('woff2'),
-         url('fonts/droidserif-bold-webfont.woff') format('woff');
+    src: url('/fonts/droidserif-bold-webfont.woff2') format('woff2'),
+         url('/fonts/droidserif-bold-webfont.woff') format('woff');
     font-weight: normal;
     font-style: normal;
 }
 @font-face {
     font-family: 'Droid Serif Bold Italic';
-    src: url('fonts/droidserif-bolditalic-webfont.woff2') format('woff2'),
-         url('fonts/droidserif-bolditalic-webfont.woff') format('woff');
+    src: url('/fonts/droidserif-bolditalic-webfont.woff2') format('woff2'),
+         url('/fonts/droidserif-bolditalic-webfont.woff') format('woff');
     font-weight: normal;
     font-style: normal;
 }
 @font-face {
     font-family: 'Droid Serif Italic';
-    src: url('fonts/droidserif-italic-webfont.woff2') format('woff2'),
-         url('fonts/droidserif-italic-webfont.woff') format('woff');
+    src: url('/fonts/droidserif-italic-webfont.woff2') format('woff2'),
+         url('/fonts/droidserif-italic-webfont.woff') format('woff');
     font-weight: normal;
     font-style: normal;
 }
