@@ -7,8 +7,8 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node ./src/server.js",
     "dev": "nodemon ./src/server.js",
-    "docker": "docker build . -t harbor.amazingdesign.eu/sinuslighting-pl/www:0.0.1",
-    "docker:push": "docker push harbor.amazingdesign.eu/sinuslighting-pl/www:0.0.1"
+    "docker": "docker build . -t harbor.amazingdesign.eu/sinuslighting-pl/www:$TAG",
+    "docker:push": "docker push harbor.amazingdesign.eu/sinuslighting-pl/www:$TAG"
   },
   "author": "",
   "license": "ISC",
