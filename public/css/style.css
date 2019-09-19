@@ -303,43 +303,6 @@ div, article, aside, details, figcaption, figure, footer, header, hgroup, nav, s
  * -----------------------------------------------------------------------------
  */
 
-@font-face {
-	font-family: 'Droid Sans';
-	src: url('/fonts/DroidSans-Regular.tff') format('tff');
-	font-weight: normal;
-	font-style: normal;
-}
-@font-face {
-    font-family: 'Droid Sans Bold';
-    src: url('/fonts/DroidSans-Bold.tff') format('tff');
-    font-weight: normal;
-    font-style: normal;
-}
-@font-face {
-    font-family: 'Droid Serif';
-    src: url('/fonts/DroidSerif-Regular.tff') format('tff');
-    font-weight: normal;
-    font-style: normal;
-}
-@font-face {
-    font-family: 'Droid Serif Bold';
-    src: url('/fonts//fonts/DroidSerif-Bold.tff') format('tff');
-    font-weight: normal;
-    font-style: normal;
-}
-@font-face {
-    font-family: 'Droid Serif Bold Italic';
-    src: url('/fonts/DroidSerif-BoldItalic.tff') format('tff');
-    font-weight: normal;
-    font-style: normal;
-}
-@font-face {
-    font-family: 'Droid Serif Italic';
-    src: url('/fonts/DroidSerif-Italic.tff') format('tff');
-    font-weight: normal;
-    font-style: normal;
-}
-
 body {
 	background: #ffffff;
 }
@@ -355,7 +318,7 @@ body, button, input, select, textarea {
 h1, h2, h3, h4, h5, h6 {
 	clear: both;
 	font-weight: normal;
-	font-family: 'Droid Serif';
+	font-family: 'Raleway', sans-serif;
 	color: #333333;
 	margin-bottom: 30px;
 	line-height: normal;
@@ -517,23 +480,23 @@ input[type="button"], input[type="reset"], input[type="submit"] {
 }
 
 .main-nav > ul > li > a, .artigo-blog-item .posted-on, .artigo-blog-item .entry-meta-data, .artigo-blog-item .entry-footer .entry-readmore a, .widget.widget_categories ul li, .widget.widget_categories ul li a, .widget.widget_tag_cloud .tagcloud a, .artigo_twitter_widget ul.artigo-tweets-list li small, button, input[type="button"], input[type="reset"], input[type="submit"], .widget.widget_recent_entries ul li a, .widget.widget_recent_entries ul li .post-date, .paging-navigation .pagination .page-numbers, .footer-social-links li a, .artigo-top, blockquote, .artigo-blog-item.artigo-blog-details .entry-tags p a, .entry-post-pagination div a, .entry-post-pagination div .post-date, .simple-article .post-date, ol.comment-list li.comment .reply a, .main-nav ul li > ul.artigo-sub-menu li a, .artigo-mega-menu-container > ul li a, .artigo-horizontal-timeline .events a, #artigo-responsive-menu-trigger {
-    font-family: 'Droid Serif';
+    font-family: 'Raleway', sans-serif;
 }
 .artigo-blog-item .entry-header .entry-cat-links a {
-    font-family: 'Droid Sans Bold';	
+    font-family: 'Raleway', sans-serif;	
 }
 .artigo-author-detail i, ol.comment-list li.comment .comment-metadata time, .artigo-blog-thumb-style .entry-header .artigo-blog-meta .posted-on {
-    font-family: 'Droid Sans';
+    font-family: 'Raleway', sans-serif;
 }
 
 .artigo-error404 h2, .artigo-error404 h3, .artigo-comingsoon-content h2, .artigo-countdown li, .main-nav ul.artigo-sub-menu li.current_page_item > a, .artigo-mega-menu-container ul li.current_page_item a {
-    font-family: 'Droid Serif Bold';	
+    font-family: 'Raleway', sans-serif;	
 }
 .artigo-error404 h4 {
-    font-family: 'Droid Sans';	
+    font-family: 'Raleway', sans-serif;	
 }
 .artigo-error404 h4 strong {
-    font-family: 'Droid Sans Bold';	
+    font-family: 'Raleway', sans-serif;	
 }
 
 /**
@@ -927,7 +890,7 @@ header#artigo-masthead.artigo-header-with-right-menu .artigo-navigation-holder .
 	font-weight: bold;
 	font-size: 11px;
 	line-height: 35px;
-    font-family: 'Droid Sans';
+    font-family: 'Raleway', sans-serif;
     letter-spacing: 0.5px;	
 }
 .header-info p a:hover {
