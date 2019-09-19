@@ -145,7 +145,6 @@ var simpleartigo = simpleartigo || {};
 
   simpleartigo.documentOnResize = {
     init: function () {
-      simpleartigo.ui.gMapResize();
     }
   };
   $(document).ready(simpleartigo.documentOnReady.init);
