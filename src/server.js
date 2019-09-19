@@ -43,6 +43,8 @@ app.get('/', renderPage('index'))
 
 app.post('/mailer', sendMail)
 
+app.get('*', renderPage('404'))
+
 app.use(errorHandler)
 
 const port = getConfig('PORT') || 3333
