@@ -590,12 +590,6 @@
 	border-color: #e42c3e;
 }
 .artigo-form-process {
-	background: #ffffff url(../images/preloader.gif) center center no-repeat;
-	display: block;
-	height: 105%;
-	width: 100%;
-}
-.artigo-form-process {
 	background-color: rgba(255, 255, 255, 0.7);
 	display: none;
 	position: absolute;
