@@ -47,7 +47,7 @@ app.get('*', renderPage('404'))
 
 app.use(errorHandler)
 
-const port = getConfig('PORT') || 3333
+const port = getConfig('PORT') || 80
 
 app.listen(
   port,
