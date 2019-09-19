@@ -1,37 +1,3 @@
-<!-- *** HEADER STARTS *** -->
-<header id="artigo-masthead" class="artigo-std-header">
-
-  <div class="header-main">
-    <div class="artigo-container">
-      <div id="logo">
-        <h1 class="site-title">
-          <a href="/" rel="home">
-            <img class="site-title__logo" src="/logos/sinus-black-logo.svg" </a> </h1> </div> </div> <div
-              class="artigo-navigation-holder">
-            <div class="artigo-container">
-
-              <!-- *** MAIN NAVIGATION STARTS *** -->
-              <div id="artigo-responsive-menu-trigger" class="artigo-responsive-menu-trigger"></div>
-              <nav class="main-nav">
-                <ul>
-                  <li class="main-nav__li"> <a href="/" title=""> Strona główna </a></li>
-                  <li class="main-nav__li"> <a href="/#about" title=""> O nas </a> </li>
-                  <li class="main-nav__li"> <a href="/#our-place" title=""> Zobacz nasz salon </a> </li>
-                  <li class="main-nav__li"> <a href="/#map" title=""> Jak dojechać? </a> </li>
-                  <li class="main-nav__li"> <a href="/#contact" title=""> Kontakt </a> </li>
-                  <li class="main-nav__li main-nav__li--bold"> <a href="/shop" title=""> Sklep </a> </li>
-                </ul>
-              </nav>
-              <!-- *** MAIN NAVIGATION END *** -->
-
-            </div>
-      </div>
-
-    </div>
-
-</header>
-<!-- *** HEADER ENDS *** -->
-
 <!-- *** CONTENT WRAP STARTS *** -->
 <div class="artigo-content-wrap">
 
@@ -56,13 +22,10 @@
 
   <div class="artigo-container artigo-container--main">
 
-    <article class="artigo-blog-item format-standard">
+    <article id="about" class="artigo-blog-item format-standard">
 
       <div class="entry-item-details">
-        <header class="entry-header">
-          <p class="entry-cat-links"> <a href="category-page.html"> <i class="fa fa-dribbble"></i> </a></p>
-          <h4> <a href="blog-detail.html" title=""> O NAS </a> </h4>
-        </header>
+        {{> header text="O nas"}}
 
         <div class="entry-content">
           <p>
@@ -83,32 +46,29 @@
       </div>
     </article>
 
-    <article class="artigo-blog-item format-gallery">
+    <article id="gallery" class="artigo-blog-item format-gallery">
 
       <div class="entry-item-details">
-        <header class="entry-header">
-          <p class="entry-cat-links"> <a href="category-page.html"> <i class="fa fa-dribbble"></i> </a></p>
-          <h4> <a href="#" title=""> Zobacz nasz salon! </a> </h4>
-        </header>
-      </div>
 
-      <div class="entry-thumbnail">
-        <div class="artigo-blog-item-slideshow-wrap">
-          <div class="artigo-blog-item-slideshow">
-            <img class="gallery__image" src="/images/gallery/1.jpg" alt="" title="">
-            <img class="gallery__image" src="/images/gallery/2.jpg" alt="" title="">
-            <img class="gallery__image" src="/images/gallery/3.jpg" alt="" title="">
-            <img class="gallery__image" src="/images/gallery/4.jpg" alt="" title="">
+        {{> header text="Zobacz nasz salon!"}}
+
+        <div class="entry-thumbnail">
+          <div class="artigo-blog-item-slideshow-wrap">
+            <div class="artigo-blog-item-slideshow">
+              <img class="gallery__image" src="/images/gallery/1.jpg" alt="" title="">
+              <img class="gallery__image" src="/images/gallery/2.jpg" alt="" title="">
+              <img class="gallery__image" src="/images/gallery/3.jpg" alt="" title="">
+              <img class="gallery__image" src="/images/gallery/4.jpg" alt="" title="">
+            </div>
+            <div class="artigo-blog-item-slideshow-nav">
+              <a class="prev"> <span class="ti-shift-left-alt"></span> </a>
+              <a class="next"> <span class="ti-shift-right-alt"></span> </a>
+            </div>
           </div>
-          <div class="artigo-blog-item-slideshow-nav">
-            <a class="prev"> <span class="ti-shift-left-alt"></span> </a>
-            <a class="next"> <span class="ti-shift-right-alt"></span> </a>
+          <div class="posted-on">
+            <p> Galeria zdjęć </p>
           </div>
         </div>
-        <div class="posted-on">
-          <p> Galeria zdjęć </p>
-        </div>
-      </div>
     </article>
 
   </div>

@@ -60,6 +60,9 @@
 .artigo-container--main {
   padding-top: 50px;
 }
+.artigo-container--no--margin {
+  padding-top: 50px;
+}
 
 .gallery__image {
   width: 100%;
@@ -70,8 +73,7 @@
 /* CONTACT */
 
 .google-map__iframe {
-  position: relative;
-  top: 8px;
+  margin-bottom: -7px;
   width: 100%;
   height: 400px;
 }
@@ -85,4 +87,37 @@
   margin: 0px !important;
 }
 
+.artigo-contact-form input[type="submit"]{
+  width: 100%;
+}
+
 /* END OF CONTACT */
+
+/* MAP */
+
+.artigo-col--no-gap {
+  padding: 0;
+  margin: 0;
+}
+
+.artigo-row--flex {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.psd-map__wrapper {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  place-items: center;
+
+  background-color: black;
+}
+
+.psd-map__img {
+  max-width: 80%;
+  margin: 50px 0;
+  max-height: 300px;
+}
+
+/* END OF MAP */
