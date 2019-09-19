@@ -26,7 +26,6 @@
 
 .preloader__icon svg {
   height: 100px;
-
   box-shadow: 0 0 0 0 rgba(0, 0, 0, 1);
   transform: scale(1);
   animation: pulse 2s infinite;
@@ -34,21 +33,19 @@
 
 @keyframes pulse {
   0% {
-      transform: scale(0.75);
+    transform: scale(0.75);
   }
-
   50% {
-      transform: scale(1);
+    transform: scale(1);
   }
-
   100% {
-      transform: scale(0.75);
+    transform: scale(0.75);
   }
 }
 
 /* END OF PRELOADER */
 
-/* HEADER */
+/* NAVIGATION */
 
 #artigo-responsive-menu-trigger:before {
   position: static !important;
@@ -80,7 +77,7 @@
   }
 }
 
-/* END OF HEADER */
+/* END OF NAVIGATION */
 
 /* SLIDER */
 
@@ -181,3 +178,19 @@
 }
 
 /* END OF MAP */
+
+/* NEWSLETTER */
+
+.newsletter__submit {
+  width: 100%;
+}
+
+/* END OF NEWSLETTER */
+
+/* HEADER */
+
+.artigo-blog-item--no-padding{
+  padding: 0 !important;
+}
+
+/* END OF HEADER */

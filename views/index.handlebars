@@ -19,13 +19,13 @@
   <!-- *** SLIDER WRAP END *** -->
 
   <!-- *** MAIN CONTENT *** -->
-
   <div class="artigo-container artigo-container--main">
 
-    <article id="about" class="artigo-blog-item format-standard">
+    {{> header text="O nas"}}
+
+    <article id="about" class="artigo-blog-item artigo-blog-item--no-padding format-standard">
 
       <div class="entry-item-details">
-        {{> header text="O nas"}}
 
         <div class="entry-content">
           <p>
@@ -46,12 +46,15 @@
       </div>
     </article>
 
+    {{> header text="Newsletter"}}
+
+    {{> newsletter}}
+
+    {{> header text="Zobacz nasz salon!"}}
+
     <article id="gallery" class="artigo-blog-item format-gallery">
 
       <div class="entry-item-details">
-
-        {{> header text="Zobacz nasz salon!"}}
-
         <div class="entry-thumbnail">
           <div class="artigo-blog-item-slideshow-wrap">
             <div class="artigo-blog-item-slideshow">
