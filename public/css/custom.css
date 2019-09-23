@@ -134,6 +134,10 @@
 
 /* SLIDER WRAP */
 
+.slider__button {
+  line-height: 28px !important;
+}
+
 .slider__button--arrow {
   position: relative;
   left: 0px;
