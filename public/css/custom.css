@@ -47,10 +47,11 @@
 
 /* NAVIGATION */
 
-.header-main{
+.header-main {
   background-color: #000;
 }
-.artigo-navigation-holder{
+
+.artigo-navigation-holder {
   background-color: #fff;
 }
 
@@ -94,12 +95,38 @@
   -webkit-text-fill-color: transparent;
 }
 
+.slider__button-wrapper--black {
+  background-color: #000;
+  color: #fff;
+}
+
+.slider__button-wrapper--black a {
+  color: #fff;
+  line-height: 28px;
+}
+
+.slider__button-wrapper--black .slider__button--arrow {
+  position: relative;
+  top: 1px;
+}
+
+.slider__button-wrapper {
+  height: 28px;
+  padding-left: 28px;
+  padding-right: 28px;
+}
+
 /* END OF SLIDER */
 
 /* MAIN NAVIGATION */
 
 .main-nav__li--bold {
   font-weight: bold;
+}
+.main-nav__li--black{
+  background-color: #000;
+  color: #fff;
+  padding: 5px;
 }
 
 /* END OF MAIN NAVIGATION */
@@ -196,7 +223,7 @@
 
 /* HEADER */
 
-.artigo-blog-item--no-padding{
+.artigo-blog-item--no-padding {
   padding: 0 !important;
 }
 
