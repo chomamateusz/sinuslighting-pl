@@ -47,14 +47,6 @@
 
 /* NAVIGATION */
 
-.header-main {
-  background-color: #000;
-}
-
-.artigo-navigation-holder {
-  background-color: #fff;
-}
-
 #artigo-responsive-menu-trigger:before {
   position: static !important;
 }
