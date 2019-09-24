@@ -39,8 +39,23 @@ const renderPage = pageName => (req, res) => {
   res.render(pageName, data)
 }
 
-app.get('/', renderPage('index'))
+const renderPages = async (req, res) => {
+  const slug = req.params.slug
+  // const data = await getDataFromCMS('pages')
 
+  // const pageData = data.find(row => row.slug === slug)
+
+  // if (!pageData) {
+  //   res.status(404).render('404')
+  //   return
+  // }
+
+  // res.render('page', pageData)
+  res.render('page', {})
+}
+
+app.get('/', renderPage('index'))
+app.get('/pages/:slug', renderPages)
 app.post('/mailer', sendMail)
 
 app.get('*', renderPage('404'))
