@@ -59,9 +59,32 @@
   text-align: center !important;
 }
 
+#logo {
+  position: relative;
+}
+
+.site-title__hr {
+  background-color: black;
+  border: 0;
+  height: 5px;
+  margin-bottom: 1.6em;
+  position: absolute;
+  top: calc(50%);
+  width: 100%;
+  z-index: -1;
+}
+
+@media (max-width: 768px) {
+  .site-title__hr {
+    height: 3px;
+  }
+}
+
 .site-title__logo {
   max-height: 100px;
   max-width: 100%;
+  background-color: #ffffff;
+  padding: 0 30px;
 }
 
 .site-title__logo--small {
