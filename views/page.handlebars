@@ -5,26 +5,32 @@
 
     <div class="artigo-content-holder artigo-fw-page">
 
-      {{> header text="Współpraca"}}
+      {{> header text=pageData.name}}
+
+      <p style="text-align: center;">
+        {{pageData.desc}}
+      </p>
+
+      <br />
+
+      <div class="image main" style="    max-height: 400px; overflow: hidden; display: flex;">
+        <img style="width: 100%; object-fit: cover;" src="{{imgSrc pageData.img._id}}" alt="{{pageData.name}}" />
+      </div>
+
+      <br />
+      <br />
+      <br />
 
       <article id="cooperation" class="artigo-blog-item artigo-blog-item--no-padding format-standard">
 
         <div class="entry-item-details">
 
           <div class="entry-content">
-            <p>
-              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sit, sunt doloribus dolor dolorum consequatur,
-              itaque omnis iusto eius nam alias, illo quaerat ab ex fuga dolorem consequuntur quos expedita! Similique.
-              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sit, sunt doloribus dolor dolorum consequatur,
-              itaque omnis iusto eius nam alias, illo quaerat ab ex fuga dolorem consequuntur quos expedita! Similique.
-              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sit, sunt doloribus dolor dolorum consequatur,
-              itaque omnis iusto eius nam alias, illo quaerat ab ex fuga dolorem consequuntur quos expedita! Similique.
-              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sit, sunt doloribus dolor dolorum consequatur,
-              itaque omnis iusto eius nam alias, illo quaerat ab ex fuga dolorem consequuntur quos expedita! Similique.
-            </p>
-          </div>
+            <div class="entry-content">
+              {{{draftToHTML pageData.content}}}
+            </div>
 
-        </div>
+          </div>
       </article>
 
     </div>
