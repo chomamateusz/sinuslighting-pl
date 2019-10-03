@@ -2,7 +2,7 @@ version: "3.0"
 
 services:
   www:
-    image: harbor.amazingdesign.eu/sinuslighting-pl/www:0.0.4
+    image: harbor.amazingdesign.eu/sinuslighting-pl/www:0.0.5
     restart: always
     env_file: .env
     ports: 
