@@ -17,18 +17,15 @@
             <div id="artigo-responsive-menu-trigger" class="artigo-responsive-menu-trigger"></div>
             <nav class="main-nav">
               <ul>
-                <li class="main-nav__li"> <a href="/#about" title=""> O nas </a> </li>
-                <li class="main-nav__li"> <a href="/#gallery" title=""> Nasz salon </a> </li>
-                <li class="main-nav__li"> <a href="/pages/cooperation" title=""> Współpraca </a> </li>
-                <li class="main-nav__li"> <a href="/#map" title=""> Jak dojechać? </a> </li>
-                <li class="main-nav__li"> <a href="/#contact" title=""> Kontakt </a> </li>
-                <li class="main-nav__li main-nav__li--bold">
-                  <a target="_blank" href="https://sklep.sinuslighting.pl" title="">
-                    <span class="main-nav__li--black">
-                      Sklep online
-                    </span>
+                {{#each menu.items}}
+                <li class="main-nav__li {{#ifCond selected 'Tak'}}main-nav__li--bold{{/ifCond}}">
+                  <a {{#ifCond selected 'Tak'}}target="_blank" {{/ifCond}} href="{{link}}" title="">
+                    {{#ifCond selected 'Tak'}}<span class="main-nav__li--black">{{/ifCond}}
+                      {{name}}
+                    {{#ifCond selected 'Tak'}}</span>{{/ifCond}}
                   </a>
                 </li>
+                {{/each}}
               </ul>
             </nav>
             <!-- *** MAIN NAVIGATION END *** -->

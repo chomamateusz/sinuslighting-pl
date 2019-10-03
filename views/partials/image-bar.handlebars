@@ -1,10 +1,7 @@
 <div class="instagram-widget">
   <ul class="instagram-pics">
-    <li> <img src="/images/image-bar/1.jpg" alt="" title=""> </li>
-    <li> <img src="/images/image-bar/3.jpg" alt="" title=""> </li>
-    <li> <img src="/images/image-bar/1.jpg" alt="" title=""> </li>
-    <li> <img src="/images/image-bar/3.jpg" alt="" title=""> </li>
-    <li> <img src="/images/image-bar/1.jpg" alt="" title=""> </li>
-    <li> <img src="/images/image-bar/3.jpg" alt="" title=""> </li>
+    {{#each footerphotos.photos}}
+    <li> <img src="{{imgSrc img._id}}" alt="" title=""> </li>
+    {{/each}}
   </ul>
 </div>

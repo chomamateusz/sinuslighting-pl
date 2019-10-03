@@ -19,11 +19,13 @@
   <!-- *** SLIDER WRAP END *** -->
 
   <!-- *** SHOP INFO *** -->
-  <a target="_blank" href="https://sklep.sinuslighting.pl/">
+  {{#if settings.cta}}
+  <a target="_blank" href="{{settings.ctalink}}">
     <div class="shop-info">
-      W <b>sklepie online</b> znajdziesz wszystkie produkty dostępne w stacjonarnym salonie. Mamy też internetowe ceny!
+      {{{settings.cta}}}
     </div>
   </a>
+  {{/if}}
   <!-- *** SHOP INFO END *** -->
 
   <!-- *** MAIN CONTENT *** -->
@@ -36,19 +38,7 @@
       <div class="entry-item-details">
 
         <div class="entry-content">
-          <p>
-            Firma Sinus istnieje nieprzerwanie od 1993 r. Początkowo jako firma handlowa, od dłuższego czasu zajmuje
-            się importem bezpośrednim. Dynamicznie rozwijanym nowym obszarem działalności firmy jest import i
-            dystrybucja produktów oświetleniowych. Immanentną cechą naszych produktów jest wysoka jakość nieokupiona
-            wygórowaną ceną. Mamy przyjemność zaprezentować Państwu żyrandole i lampy o unikalnym designie łączącym
-            nowoczesność i stylową elegancję.
-
-            Nasza stale rozwijająca się oferta skierowana jest do osób z wyrafinowanym gustem i poczuciem stylu.
-            Niepowtarzalny asortyment lamp stanowi podstawę współpracy z projektantami i firmami oferującymi
-            nietuzinkowe rozwiązania wyposażenia wnętrz.
-
-            Serdecznie zapraszamy do współpracy!
-          </p>
+          {{{draftToHTML settings.about}}}
         </div>
 
       </div>
@@ -66,10 +56,9 @@
         <div class="entry-thumbnail">
           <div class="artigo-blog-item-slideshow-wrap">
             <div class="artigo-blog-item-slideshow">
-              <img class="gallery__image" src="/images/gallery/1.jpg" alt="" title="">
-              <img class="gallery__image" src="/images/gallery/2.jpg" alt="" title="">
-              <img class="gallery__image" src="/images/gallery/3.jpg" alt="" title="">
-              <img class="gallery__image" src="/images/gallery/4.jpg" alt="" title="">
+              {{#each gallery.photos}}
+              <img class="gallery__image" src="{{imgSrc img._id}}" alt="" title="">
+              {{/each}}
             </div>
             <div class="artigo-blog-item-slideshow-nav">
               <a class="prev"> <span class="ti-shift-left-alt"></span> </a>

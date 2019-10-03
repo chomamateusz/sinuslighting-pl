@@ -4,12 +4,14 @@ const express = require('express')
 const exphbs = require('express-handlebars')
 const bodyParser = require('body-parser')
 const path = require('path')
-const fetch = require('node-fetch')
 const cors = require('cors')
 const { getConfig } = require('@bit/amazingdesign.utils.config')
+const draftToHtml = require('draftjs-to-html')
 
 const sendMail = require('./emaillabs-sender')
 const errorHandler = require('./errorHandler')
+const getFileSrc = require('./getFileSrc')
+const getDataFromCMS = require('./getDataFromCMS')
 
 const app = express()
 
@@ -20,45 +22,75 @@ app.use(bodyParser.urlencoded({ extended: true }))
 app.engine('handlebars', exphbs({
   defaultLayout: 'main',
   helpers: {
+    ifCond: (v1, v2, options) => {
+      if (v1 === v2) {
+        return options.fn(this);
+      }
+      return options.inverse(this);
+    },
+    breaklines: (text) => text && text.replace(/(\r\n|\n|\r)/gm, '<br />'),
+    draftToHTML: (value) => draftToHtml(value),
+    flexBasisFromArrayLength: (arr) => (100 / arr.length + '%'),
+    imgSrc: (id) => getFileSrc(id, 'photos'),
+    fileSrc: (id) => getFileSrc(id, 'files'),
     ifEven: (conditional, options) => conditional % 2 == 0
       ? options.fn(this)
       : options.inverse(this),
     ifNotEven: (conditional, options) => conditional % 2 !== 0
       ? options.fn(this)
       : options.inverse(this)
-  }
+  },
+  layoutsDir: path.join(__dirname, "../views/layouts"),
+  partialsDir: path.join(__dirname, "../views/partials"),
 }))
-
 app.set('view engine', 'handlebars')
 
 app.use('/', express.static(path.join(__dirname, '../public')))
 
-const renderPage = pageName => (req, res) => {
-  const data = {}
+const getCommonData = async () => ({
+  settings: await getDataFromCMS('settings', { singleton: true }),
+  footerphotos: await getDataFromCMS('footerphotos', { singleton: true }),
+  menu: await getDataFromCMS('menu', { singleton: true }),
+})
 
-  res.render(pageName, data)
+const renderMainPage = async (req, res) => {
+  const data = {
+    ...(await getCommonData()),
+    gallery: await getDataFromCMS('gallery', { singleton: true }),
+  }
+
+  res.render('index', data)
 }
 
-const renderPages = async (req, res) => {
+const renderPage = async (req, res) => {
   const slug = req.params.slug
-  // const data = await getDataFromCMS('pages')
+  const pagesData = await getDataFromCMS('pages', { limit: 1000000000, params: { query: { slug } } })
 
-  // const pageData = data.find(row => row.slug === slug)
+  const pageData = pagesData[0]
 
-  // if (!pageData) {
-  //   res.status(404).render('404')
-  //   return
-  // }
+  if (!pageData) {
+    res.status(404).render('404', await getCommonData())
+    return
+  }
 
-  // res.render('page', pageData)
-  res.render('page', {})
+  const data = {
+    ...(await getCommonData()),
+    pageData
+  }
+
+  res.render('page', data)
 }
 
-app.get('/', renderPage('index'))
-app.get('/pages/:slug', renderPages)
+app.get('/', renderMainPage)
+app.get('/pages/:slug', renderPage)
+
+app.get('/thanks/newsletter', async (req, res) => res.render('thanks-newsletter', await getCommonData()))
+app.get('/thanks/contact', async (req, res) => res.render('thanks-contact', await getCommonData()))
+
+
 app.post('/mailer', sendMail)
 
-app.get('*', renderPage('404'))
+app.use(async (req, res, next) => res.status(404).render('404', await getCommonData()))
 
 app.use(errorHandler)
 
