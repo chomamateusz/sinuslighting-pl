@@ -54,20 +54,25 @@
           <h2> WYŚLIJ WIADOMOŚĆ </h2>
 
           <form class="artigo-contact-form" method="post" action="/mailer">
+            <input type="hidden" name="emails[]" value="chomamateusz@gmail.com">
+            {{!-- <input type="hidden" name="emails[]" value="kontakt@sinuslighting.pl"> --}}
+            <input type="hidden" name="redirect" value="https://sinuslighting.pl/thanks/contact">
+            <input type="hidden" name="subject" value="Nowa wiadomość z formularza na stronie sinuslighting.pl">
+
             <div class="artigo-contact-form-result"></div>
             <div class="artigo-form-process"></div>
             <div class="artigo-row">
               <div class="artigo-col-6">
-                <input type="text" value="" name="author" id="author" class="artigo-form-control required"
-                  placeholder="IMIĘ">
+                <input type="text" value="" name="fromName" id="author" class="artigo-form-control required"
+                  placeholder="IMIĘ" required>
               </div>
               <div class="artigo-col-6">
-                <input type="email" value="" name="email" id="email" placeholder="E-MAIL"
-                  class="artigo-form-control required email">
+                <input type="email" value="" name="from" id="email" placeholder="E-MAIL"
+                  class="artigo-form-control required email" required>
               </div>
             </div>
-            <textarea rows="5" cols="2" name="comment" id="comment" class="artigo-form-control required"
-              placeholder="WIADOMOŚĆ"></textarea>
+            <textarea rows="5" cols="2" name="message" id="comment" class="artigo-form-control required"
+              placeholder="WIADOMOŚĆ" required></textarea>
             <input type="submit" value="WYŚLIJ" class="submit" id="submit" name="submit">
           </form>
 

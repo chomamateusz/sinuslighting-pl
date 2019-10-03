@@ -72,7 +72,7 @@ const sendEmailThroughEmailLabs = (emailsArr, subject, message, from, from_name,
     form: {
       smtp_account: smtp,
       to: toObject,
-      subject: 'Formularz kontaktowy z nawagezdrowia.lublin.pl do ' + subject,
+      subject,
       html: message,
       txt: message,
       from,
