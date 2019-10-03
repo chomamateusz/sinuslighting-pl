@@ -1,13 +1,21 @@
-<form method="get" class="newsletter__form" action="/">
+<div id="mlb2-1531166" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-1531166">
 
-  <input 
-    class="newsletter__field" 
-    placeholder="Wpisz adres email aby otrzymać najnowsze promocje!" 
-    name="s" 
-    type="newsletter"
-  >
-  <button type="submit" class="newsletter__submit"><span class="ti-email"> WYŚLIJ</span></button>
+  <form style="text-align: center;" action="https://landing.mailerlite.com/webforms/submit/j6u1s8" data-id="1531166"
+    data-code="j6u1s8" method="post">
 
-  <div class="artigo-topmargin-60"></div>
+    <input type="hidden" name="ml-submit" value="1" />
+    <input class="newsletter__field" placeholder="Wpisz adres email aby otrzymać najnowsze promocje!"
+      name="fields[email]" type="email" />
+    <input name="regulations" style="width: auto;" id="newsletter-reg" type="checkbox" required />
+    <button type="submit" class="primary newsletter__submit"><span class="ti-email"> WYŚLIJ</span></button>
+    <button disabled="disabled" style="display: none;" type="button" class="loading newsletter__submit"><span class="ti-email"> Zapisywanie ... </span></button>
 
-</form>
+    <label for="newsletter-reg">
+      Akceptuje regulamin
+    </label>
+
+    <div class="artigo-topmargin-60"></div>
+
+  </form>
+
+</div>
