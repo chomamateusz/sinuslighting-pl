@@ -272,3 +272,57 @@
 }
 
 /* END OF HEADER */
+
+/* STICKY SOCIALS */
+
+.sticky-social {
+  position: fixed;
+  z-index: 99999;
+  right: -7px;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 5px;
+  background-color: transparent;
+  border: 1px solid white;
+}
+
+.sticky-social__inner {
+  background-color: #fff;
+}
+
+.sticky-social__links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+.sticky-social__li {
+  border: 1px solid black;
+}
+
+.sticky-social__li:first-of-type {
+  border-bottom: none;
+}
+
+.sticky-social__li:last-of-type {
+  border-top: none;
+}
+
+.sticky-social__link {
+  box-sizing: border-box;
+  display: flex;
+  height: 40px;
+  width: 40px;
+  justify-content: center;
+  align-items: center;
+}
+
+.sticky-social__link:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+.sticky-social__icon {}
+
+/* END OF STICKY SOCIALS */
