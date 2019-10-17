@@ -1,9 +1,9 @@
 @charset "utf-8";
 /*
 Template Name: Artigo – Simple And Minimal Blog Template
-Template URI: http://sthemes.co/html/artigo
+Template URI: https://sthemes.co/html/artigo
 Author: SThemes
-Author URI: http://sthemes.co/
+Author URI: https://sthemes.co/
 Description: 
 Version: 1.1
 Tags: black, article, blog, news, white, light, dark, two-columns, three-columns, left-sidebar, right-sidebar, fixed-layout, responsive-layout, custom-background, custom-header, custom-menu, editor-style, featured-images, flexible-header, full-width-template, microformats, post-formats, rtl-language-support, sticky-post, theme-options, translation-ready, accessibility-ready
@@ -3152,7 +3152,7 @@ ol.comment-list li.comment:last-child {
  * -----------------------------------------------------------------------------
  */
 .artigo-comingsoon-layout {
-	background: url(http://placehold.it/1920x1080/) center center no-repeat;
+	background: url(https://placehold.it/1920x1080/) center center no-repeat;
 }
 
 .artigo-comingsoon-layout .artigo-content-wrap {
@@ -3783,11 +3783,11 @@ ol.comment-list li.comment:last-child {
 	padding: 0;
 }
 .artigo-title-bg {
-	 background: url(http://placehold.it/1920x400/000000) center center no-repeat;
+	 background: url(https://placehold.it/1920x400/000000) center center no-repeat;
 	 position: relative;
 }
 .artigo-about-bg {
-	 background: url(http://placehold.it/1920x670/373737) center center no-repeat;
+	 background: url(https://placehold.it/1920x670/373737) center center no-repeat;
 	 position: relative;
 }
 .artigo-about-bg:before {
@@ -3802,7 +3802,7 @@ ol.comment-list li.comment:last-child {
 	right: 50%;
 }
 .artigo-row-fw.artigo-row-fw.artigo-timeline-parallax {
-	background: url(http://placehold.it/1920x1297/000000) left center no-repeat;
+	background: url(https://placehold.it/1920x1297/000000) left center no-repeat;
 	padding: 80px 0 0;
 }
 .artigo-row-fw.artigo-row-fw.artigo-timeline-parallax.artigo-fw-no-padding {
