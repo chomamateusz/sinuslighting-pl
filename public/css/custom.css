@@ -326,3 +326,11 @@
 .sticky-social__icon {}
 
 /* END OF STICKY SOCIALS */
+
+/*  COOKIE CONSENT */
+
+.cc-window {
+  z-index: 999998;
+}
+
+/* END OF COOKIE CONSENT */
