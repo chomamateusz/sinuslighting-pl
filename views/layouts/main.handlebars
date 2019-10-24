@@ -6,7 +6,7 @@
   <script async src="https://www.googletagmanager.com/gtag/js?id=UA-150778720-1"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
+    function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
 
     gtag('config', 'UA-150778720-1');
@@ -69,6 +69,9 @@
 
   <link rel="stylesheet" type="text/css" href="/css/responsive.css">
 
+  <!--  COOKIE CONSENT -->
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.css" />
+
   <!--  OWN CSS -->
   <link rel="stylesheet" href="/css/custom.css">
 
@@ -116,6 +119,25 @@
   <!-- SLICEY ADD-ON FILES -->
   <script src='js/rs-plugin/js/revolution.addon.slicey.min.js?ver=1.0.0'></script>
 
+  <!--  COOKIE CONSENT -->
+  <script src="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.js" data-cfasync="false"></script>
+  <script>
+    window.cookieconsent.initialise({
+      "palette": {
+        "popup": {
+          "background": "#000"
+        },
+        "button": {
+          "background": "#edd100"
+        }
+      },
+      "showLink": false,
+      "content": {
+        "message": "Ta strona wykorzystuję pliki cookies w celu zapewnienia prawidłowego działania sklepu.",
+        "dismiss": "Zgoda"
+      }
+    });
+  </script>
 
   <!-- OWN JS -->
 
