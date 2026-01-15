@@ -250,7 +250,12 @@ function getStaticContactPartial() {
                 </div>
                 <div class="artigo-contact-text-holder">
                   <h6> ADRES </h6>
+                  <!-- ========================================
+                       EDITABLE: ADRES (Address)
+                       Zmien adres ponizej. Uzyj <br /> dla nowej linii.
+                       ======================================== -->
                   <p> {{{breaklines settings.address}}}</p>
+                  <!-- ======== KONIEC: ADRES ======== -->
                 </div>
               </div>
             </div>
@@ -262,10 +267,20 @@ function getStaticContactPartial() {
                 </div>
                 <div class="artigo-contact-text-holder">
                   <h6> KONTAKT </h6>
+                  <!-- ========================================
+                       EDITABLE: TELEFON (Phone)
+                       Zmien numer telefonu ponizej. Uzyj <br /> dla nowej linii.
+                       ======================================== -->
                   <p> {{{breaklines settings.phone}}} </p>
+                  <!-- ======== KONIEC: TELEFON ======== -->
+                  <!-- ========================================
+                       EDITABLE: EMAIL
+                       Zmien adres email ponizej (w dwoch miejscach - href i tekst).
+                       ======================================== -->
                   <p>
                     <a href="mailto:{{settings.email}}">{{settings.email}}</a>
                   </p>
+                  <!-- ======== KONIEC: EMAIL ======== -->
                 </div>
               </div>
             </div>
@@ -277,7 +292,12 @@ function getStaticContactPartial() {
                 </div>
                 <div class="artigo-contact-text-holder">
                   <h6> GODZINY OTWARCIA </h6>
+                  <!-- ========================================
+                       EDITABLE: GODZINY OTWARCIA (Opening Hours)
+                       Zmien godziny otwarcia ponizej. Uzyj <br /> dla nowej linii.
+                       ======================================== -->
                   {{{breaklines settings.hours}}}
+                  <!-- ======== KONIEC: GODZINY OTWARCIA ======== -->
                 </div>
               </div>
             </div>
@@ -397,6 +417,49 @@ async function getStaticMainLayout() {
 // HTML PAGE GENERATION
 // ============================================
 
+// Instruction block for editable sections
+const EDITABLE_INSTRUCTIONS = `
+<!--
+================================================================================
+    INSTRUKCJA EDYCJI / EDITING INSTRUCTIONS
+================================================================================
+
+    Ten plik HTML mozna edytowac bezposrednio na serwerze FTP.
+    This HTML file can be edited directly on the FTP server.
+
+    SEKCJE DO EDYCJI (szukaj "EDITABLE:" w kodzie):
+    EDITABLE SECTIONS (search for "EDITABLE:" in the code):
+
+    1. ADRES (Address)
+       - Szukaj: "EDITABLE: ADRES"
+       - Uzyj <br /> dla nowej linii
+
+    2. TELEFON (Phone)
+       - Szukaj: "EDITABLE: TELEFON"
+       - Uzyj <br /> dla nowej linii
+
+    3. EMAIL
+       - Szukaj: "EDITABLE: EMAIL"
+       - UWAGA: Zmien w DWOCH miejscach (href="mailto:..." i tekst)
+
+    4. GODZINY OTWARCIA (Opening Hours)
+       - Szukaj: "EDITABLE: GODZINY OTWARCIA"
+       - Uzyj <br /> dla nowej linii
+
+    PRZYKLAD / EXAMPLE:
+    Poniedzialek - Piatek: 10:00 - 18:00<br />
+    Sobota: 10:00 - 14:00<br />
+    Niedziela: Zamkniete
+
+    WAZNE / IMPORTANT:
+    - NIE usuwaj znacznikow HTML (<p>, <br />, <a>, itp.)
+    - NIE zmieniaj innych czesci pliku
+    - Po edycji zapisz plik i odswiez strone w przegladarce
+
+================================================================================
+-->
+`;
+
 async function renderPage(templateName, data, outputPath, customTemplate = null) {
   // Get layout
   const layoutSrc = await getStaticMainLayout();
@@ -416,7 +479,10 @@ async function renderPage(templateName, data, outputPath, customTemplate = null)
 
   // Compile layout with body
   const layoutTemplate = Handlebars.compile(layoutSrc);
-  const html = layoutTemplate({ ...data, body });
+  let html = layoutTemplate({ ...data, body });
+
+  // Add editable instructions after <!doctype html>
+  html = html.replace('<!doctype html>', '<!doctype html>' + EDITABLE_INSTRUCTIONS);
 
   // Ensure output directory exists
   await fs.mkdir(path.dirname(outputPath), { recursive: true });
